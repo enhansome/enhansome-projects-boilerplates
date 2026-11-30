@@ -19,7 +19,7 @@
             "open_issues": 231,
             "owner": "android",
             "repo": "architecture-samples",
-            "stars": 45920,
+            "stars": 45918,
             "topics": [
               "android",
               "android-architecture",
@@ -93,7 +93,7 @@
             "open_issues": 50,
             "owner": "androidannotations",
             "repo": "androidannotations",
-            "stars": 10965,
+            "stars": 10964,
             "topics": [
               "android",
               "androidannotations",
@@ -401,7 +401,7 @@
             "open_issues": 79,
             "owner": "sahat",
             "repo": "megaboilerplate",
-            "stars": 3792,
+            "stars": 3790,
             "topics": []
           },
           "first_seen": "2026-08-28T14:21:55.906Z"
@@ -427,7 +427,7 @@
                 "open_issues": 3,
                 "owner": "sahat",
                 "repo": "hackathon-starter",
-                "stars": 35258,
+                "stars": 35257,
                 "topics": [
                   "boilerplate",
                   "hackathon",
@@ -455,7 +455,7 @@
                 "open_issues": 118,
                 "owner": "hagopj13",
                 "repo": "node-express-boilerplate",
-                "stars": 7663,
+                "stars": 7664,
                 "topics": [
                   "boilerplate",
                   "es2018",
@@ -489,7 +489,7 @@
                 "open_issues": 83,
                 "owner": "icebob",
                 "repo": "vue-express-mongo-boilerplate",
-                "stars": 2819,
+                "stars": 2818,
                 "topics": [
                   "boilerplate",
                   "express",
@@ -644,7 +644,7 @@
                 "open_issues": 90,
                 "owner": "yeoman",
                 "repo": "generator-angular",
-                "stars": 5662,
+                "stars": 5661,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:21:55.906Z"
@@ -1224,7 +1224,7 @@
                 "open_issues": 15,
                 "owner": "electron-react-boilerplate",
                 "repo": "electron-react-boilerplate",
-                "stars": 24242,
+                "stars": 24241,
                 "topics": [
                   "babel",
                   "boilerplate",
@@ -1282,7 +1282,7 @@
                 "open_issues": 1,
                 "owner": "WhitestormJS",
                 "repo": "whitestorm-typescript-boilerplate",
-                "stars": 288,
+                "stars": 287,
                 "topics": [
                   "boilerplate",
                   "react",
@@ -1385,7 +1385,7 @@
             "open_issues": 344,
             "owner": "cookiecutter",
             "repo": "cookiecutter",
-            "stars": 25189,
+            "stars": 25188,
             "topics": [
               "cookiecutter",
               "python"
@@ -1737,7 +1737,7 @@
             "open_issues": 61,
             "owner": "aspnetboilerplate",
             "repo": "aspnetboilerplate",
-            "stars": 12003,
+            "stars": 12004,
             "topics": [
               "abp",
               "architecture",
@@ -1839,7 +1839,7 @@
             "open_issues": 73,
             "owner": "google",
             "repo": "web-starter-kit",
-            "stars": 18250,
+            "stars": 18249,
             "topics": []
           },
           "first_seen": "2026-08-28T14:21:55.906Z"
@@ -1955,7 +1955,7 @@
             "open_issues": 161,
             "owner": "joaotavora",
             "repo": "yasnippet",
-            "stars": 2969,
+            "stars": 2970,
             "topics": []
           },
           "first_seen": "2026-08-28T14:21:55.906Z"
@@ -2032,7 +2032,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:25:04.429Z",
+    "last_updated": "2026-11-30T11:36:52.807Z",
     "original_repository_info": {
       "archived": false,
       "description": "Boilerplates for mobile and web apps",
