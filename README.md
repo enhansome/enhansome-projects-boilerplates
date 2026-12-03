@@ -23,8 +23,8 @@ Curated list of boilerplates and templates to enhance productivity.
 
 *Boilerplates and templates for Android*
 
-* [Android Architecture Blueprints](https://github.com/googlesamples/android-architecture) ⭐ 45,917 | 🐛 231 | 🌐 Kotlin | 📅 2026-11-28 Demonstrates a basic Model-View-Presenter architecture and showcases various TODO app implementations.
-* [Beginning Android Resources](https://github.com/codepath/android_guides/wiki/Beginning-Android-Resources) ⭐ 28,340 | 🐛 163 | 📅 2026-01-16 Android Guide.
+* [Android Architecture Blueprints](https://github.com/googlesamples/android-architecture) ⭐ 45,919 | 🐛 231 | 🌐 Kotlin | 📅 2026-12-02 Demonstrates a basic Model-View-Presenter architecture and showcases various TODO app implementations.
+* [Beginning Android Resources](https://github.com/codepath/android_guides/wiki/Beginning-Android-Resources) ⭐ 28,341 | 🐛 163 | 📅 2026-01-16 Android Guide.
 * [Universal Music Player](https://github.com/googlesamples/android-UniversalMusicPlayer) ⚠️ Archived Google sample application that shows how to implement an audio media app that works across multiple form factors and provides a consistent user experience on Android phones, tablets, Auto, Wear and Cast devices.
 * [Android Annotations](https://github.com/excilys/androidannotations) ⚠️ Archived Fast Android Development. Easy maintainance.
 * [Android Cookbook Examples](https://github.com/IanDarwin/Android-Cookbook-Examples) ⭐ 1,021 | 🐛 3 | 🌐 Java | 📅 2026-07-02 Collected code examples from the O'Reilly Android Cookbook.
@@ -54,8 +54,8 @@ Curated list of boilerplates and templates to enhance productivity.
 * [Yeoman](https://github.com/yeoman) The web's scaffolding tool for modern webapps. Includes many generators to get started.
 
 * [NodeJS](#node-js)
-  * [Hackathon Starter](https://github.com/sahat/hackathon-starter) ⭐ 35,255 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-01 A boilerplate for Node.js web applications.
-  * [Node-Express-Mongoose Boilerplate](https://github.com/hagopj13/node-express-mongoose-boilerplate) ⭐ 7,664 | 🐛 118 | 🌐 JavaScript | 📅 2024-07-08 - A boilerplate for building production-ready RESTful APIs using Node.js, Express, and Mongoose.
+  * [Hackathon Starter](https://github.com/sahat/hackathon-starter) ⭐ 35,254 | 🐛 3 | 🌐 JavaScript | 📅 2026-12-02 A boilerplate for Node.js web applications.
+  * [Node-Express-Mongoose Boilerplate](https://github.com/hagopj13/node-express-mongoose-boilerplate) ⭐ 7,663 | 🐛 118 | 🌐 JavaScript | 📅 2024-07-08 - A boilerplate for building production-ready RESTful APIs using Node.js, Express, and Mongoose.
   * [Vue-Express-Mongo Boilerplate](https://github.com/icebob/vue-express-mongo-boilerplate) ⚠️ Archived - Full stack JS web app boilerplate with Express, Mongo and VueJS)
   * [Express Boilerplate](https://github.com/expressjs/generator) ⭐ 1,848 | 🐛 79 | 🌐 JavaScript | 📅 2026-03-02 Boilerplate generator for Express.js Projects
   * [Node Module boilerplate](https://github.com/sindresorhus/node-module-boilerplate) ⭐ 744 | 🐛 1 | 🌐 JavaScript | 📅 2024-08-24 Boilerplate to kickstart creating a node module
@@ -78,7 +78,7 @@ Curated list of boilerplates and templates to enhance productivity.
   * [React Boilerplate](https://github.com/petehunt/react-boilerplate) ⭐ 541 | 🐛 6 | 🌐 JavaScript | 📅 2022-09-22 Boilerplate for creating a React npm package
   * [Library Boilerplate](https://github.com/gaearon/library-boilerplate) ⭐ 383 | 🐛 7 | 🌐 JavaScript | 📅 2016-02-28 An opinionated boilerplate for React libraries including ESLint, Mocha, Babel, Webpack and an example powered by Webpack Dev Server and React Hot Loader
   * [Flask React Boilerplate](https://github.com/alexkuz/flask-react-boilerplate) ⚠️ Archived Flask and react Boilerplate
-  * [Coffee React Quickstart ](https://github.com/KyleAMathews/coffee-react-quickstart) ⭐ 254 | 🐛 10 | 🌐 CoffeeScript | 📅 2016-03-27 Quickstart for building React single page apps using Coffeescript, Gulp, Webpack, and React-Router
+  * [Coffee React Quickstart ](https://github.com/KyleAMathews/coffee-react-quickstart) ⭐ 253 | 🐛 10 | 🌐 CoffeeScript | 📅 2016-03-27 Quickstart for building React single page apps using Coffeescript, Gulp, Webpack, and React-Router
   * [React NPM Component Starter](https://github.com/yogaboll/react-npm-component-starter) ⭐ 169 | 🐛 1 | 🌐 JavaScript | 📅 2019-01-22 A minimal boilerplate for building a React component for NPM
   * [Boilerplate Webpack React](https://github.com/tcoopman/boilerplate-webpack-react) ⭐ 44 | 🐛 2 | 🌐 JavaScript | 📅 2016-01-16 Boilerplate project for Reactjs with webpack, gulp and stylus
   * [post3ree-boilerplate](https://github.com/hex22a/post3ree-boilerplate) ⚠️ Archived Boilerplate for a universal application using 3REE stack (React, Redux, RethinkDB, Express) + PostCSS
@@ -102,7 +102,7 @@ Curated list of boilerplates and templates to enhance productivity.
   * [Polymer Seed Element](https://github.com/PolymerElements/seed-element) ⚠️ Archived An element providing a starting point for your own reusable Polymer elements.
 
 * [Electron](#electron)
-  * [Electron React Boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate) ⭐ 24,239 | 🐛 15 | 🌐 TypeScript | 📅 2026-10-30 A Foundation for Scalable Electron Apps
+  * [Electron React Boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate) ⭐ 24,239 | 🐛 16 | 🌐 TypeScript | 📅 2026-10-30 A Foundation for Scalable Electron Apps
   * [Electron Boilerplate](https://github.com/sindresorhus/electron-boilerplate) ⚠️ Archived Boilerplate for electron-node
   * [WhiteStormJS - React/Redux - three.js - TypeScript boilerplate](https://github.com/WhitestormJS/whitestorm-typescript-boilerplate) ⭐ 287 | 🐛 1 | 🌐 JavaScript | 📅 2018-08-28 A starter kit for crafting 3D applications using modern technologies
 
@@ -143,7 +143,7 @@ Curated list of boilerplates and templates to enhance productivity.
 
 *Boilerplates and templates for Ruby*
 
-* [AngularJS Rails Templates](https://github.com/pitr/angular-rails-templates) ⭐ 561 | 🐛 9 | 🌐 Ruby | 📅 2025-11-23 Rails and Angular Tempate.
+* [AngularJS Rails Templates](https://github.com/pitr/angular-rails-templates) ⭐ 560 | 🐛 9 | 🌐 Ruby | 📅 2025-11-23 Rails and Angular Tempate.
 * [Rails Bootstrap](https://github.com/RailsApps/rails-bootstrap) ⭐ 514 | 🐛 9 | 🌐 Ruby | 📅 2017-05-17 Starter App for Rails and Bootstrap
 * [AngularJS Sinatra Bootstrap](https://github.com/dannolan/angularjs-sinatra-bootstrap-template) Angular Sinatra Bootstrap template.
 * [Rails Composer](http://railsapps.github.io/rails-composer/) Use Rails Composer to generate any of the example applications from the RailsApps project.
@@ -152,7 +152,7 @@ Curated list of boilerplates and templates to enhance productivity.
 
 *Boilerplates and templates for C#.NET and ASP.NET*
 
-* [ASP.NET Boilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) ⭐ 12,004 | 🐛 60 | 🌐 C# | 📅 2026-12-01 ASP.NET Boilerplate is a starting point for new modern web applications using best practices and most popular tools.
+* [ASP.NET Boilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) ⭐ 12,003 | 🐛 60 | 🌐 C# | 📅 2026-12-01 ASP.NET Boilerplate is a starting point for new modern web applications using best practices and most popular tools.
 
 ## Go
 
@@ -187,7 +187,7 @@ Curated list of boilerplates and templates to enhance productivity.
 *Templating Systems for Different IDE's*
 
 * [Yasnippet](https://github.com/capitaomorte/yasnippet) ⭐ 2,971 | 🐛 161 | 🌐 Emacs Lisp | 📅 2025-06-04 A template system for Emacs.
-* [Vim Template](https://github.com/aperezdc/vim-template) ⭐ 379 | 🐛 22 | 🌐 Vim Script | 📅 2026-06-14 Simple Vim Templates plugin.
+* [Vim Template](https://github.com/aperezdc/vim-template) ⭐ 380 | 🐛 22 | 🌐 Vim Script | 📅 2026-06-14 Simple Vim Templates plugin.
 
 ## GitHub
 
@@ -208,4 +208,4 @@ To the extent possible under law, [Melvin Philips](http://melvinphilips.com) has
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
